@@ -18,41 +18,58 @@ A three-page website with:
 
 **Technologies:** HTML, CSS, JavaScript and jQuery.
 
-## Assignment 2 — Online Student Registration Form
+## Assignment 2 — Online Student Registration Form (PHP)
 
 **Folder:** `assignment-2-registration/`
 
-- `index.html` — student registration form
-- `api/register.js` — server-side validation and formatted confirmation response using a Vercel Node.js Function
+- `index.php` — registration form, PHP server-side validation and formatted confirmation page
 - `css/style.css` — form and result styling
-- `js/registration.js` — jQuery interactions and client-side behaviour
+- `js/registration.js` — jQuery phone-number filtering and submit confirmation
 
-**Technologies:** HTML, CSS, JavaScript, jQuery and Node.js (Vercel Function).
+**Technologies:** HTML, CSS, JavaScript, jQuery and PHP.
 
-The form checks the submitted details and displays a formatted confirmation page. Like the original PHP version, it does not save registrations to a database.
+The form validates the submitted details on the server and displays the information in a confirmation table. It does not save registrations to a database because database storage is not required for this assignment.
 
-### Deploy Assignment 2 on Vercel
+## Deploy on InfinityFree
 
-1. Import this GitHub repository into Vercel.
-2. In the Vercel project settings, set **Root Directory** to `assignment-2-registration`.
-3. Keep the framework preset as **Other** and leave the build command and output directory empty.
-4. Deploy. Vercel serves `index.html` as the page and `api/register.js` as the `/api/register` serverless endpoint.
+1. Create your InfinityFree hosting account and website/subdomain.
+2. Open the website's `htdocs` folder using File Manager or FTP.
+3. Upload the two assignment folders and the root `index.html` file into `htdocs`. Keep the folder names unchanged.
+4. The uploaded structure should look like this:
 
-If the Vercel project already exists, update its Root Directory to `assignment-2-registration` before redeploying.
+   ```text
+   htdocs/
+     index.html
+     assignment-1-resume-biodata/
+       index.html
+       resume.html
+       biodata.html
+       css/style.css
+       js/script.js
+     assignment-2-registration/
+       index.php
+       css/style.css
+       js/registration.js
+   ```
+
+5. Open your website root to see both assignments.
+6. Open `https://YOUR-SUBDOMAIN/assignment-2-registration/` to test the PHP registration form.
+7. Submit sample information. Confirm that valid details appear in the confirmation table and invalid details produce validation messages.
+
+**Important:** Assignment 2 must be hosted on a PHP-enabled server. It will not process the form by opening the PHP file directly from your computer or by using a static-only host. Test with sample information rather than real personal information.
 
 ## Run locally
 
-Assignment 1 can be opened directly from `assignment-1-resume-biodata/index.html`.
-
-Assignment 2 needs a Node.js serverless-function environment to process submissions. The static HTML file can be previewed locally, but its submission endpoint will only work after deploying to Vercel or running it with the Vercel CLI.
+- Assignment 1: open `assignment-1-resume-biodata/index.html` in a browser.
+- Assignment 2: run it through XAMPP (start Apache and place the repository folder inside `htdocs`) or use the PHP built-in server from inside `assignment-2-registration` with `php -S localhost:8000`.
 
 ## Viva points
 
 - **HTML:** structures pages, navigation, tables and form controls.
 - **CSS:** styles the layout, typography, forms and tables.
-- **JavaScript:** adds browser-side interactions and phone-number input filtering.
+- **JavaScript:** adds browser-side interaction and phone-number input filtering.
 - **jQuery:** simplifies event handling and DOM interaction.
-- **Node.js Function:** receives form data, validates it on the server, and returns the formatted result page.
+- **PHP:** runs on the server, receives form data through `POST`, validates it and displays the submitted details.
 
 ## Before submission
 
