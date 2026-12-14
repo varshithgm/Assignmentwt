@@ -4,6 +4,10 @@ A static classroom web application built using **HTML, CSS, JavaScript and jQuer
 
 This is the separate HTML version of Assignment 2 for static hosting on Vercel. The PHP version remains in the `assignment-2-registration/` folder for PHP hosting such as InfinityFree.
 
+## Live Website
+
+[Open the deployed Assignment 2 registration form](https://assignmentwt-assignment-2-registrat.vercel.app/)
+
 ## Run locally
 
 1. Open this `assignment-2-registration-html` folder in Visual Studio Code.
@@ -23,9 +27,6 @@ This version uses only static HTML, CSS and JavaScript, so it can be hosted on V
 4. Select **Other** as the Framework Preset.
 5. Leave the Build Command and Output Directory empty.
 6. Deploy the project. Vercel will serve `index.html` from this folder.
-7. Open the Vercel URL and test the registration form.
-
-If a Vercel project is already connected to the PHP folder, create a separate Vercel project for this HTML version and choose the new Root Directory.
 
 ## Project files
 
