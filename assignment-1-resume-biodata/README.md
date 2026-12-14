@@ -33,7 +33,7 @@ An internet connection is required for jQuery, which is loaded from the official
 
 ### Live Website
 
-The deployed Vercel URL will be added here once the Assignment 1 deployment URL is available.
+[View the deployed Resume and Bio-data Website](https://assignmentwt-assignment-1-resume-bi.vercel.app/)
 
 ## Project Structure
 
