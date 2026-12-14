@@ -48,8 +48,8 @@ module.exports = async function handler(req, res) {
     return res.end("Method Not Allowed");
   }
 
-  const requestUrl = new URL(req.url, `https://${req.headers.host || "localhost"}`);
-  const basePath = requestUrl.pathname.replace(/\/api\/register\/?$/, "");
+  const requestPath = String(req.url || "/").split("?")[0];
+  const basePath = requestPath.replace(/\/api\/register\/?$/, "");
   const prefix = basePath === "/" ? "" : basePath;
   const cssPath = `${prefix}/css/style.css`;
   const homePath = `${prefix}/`;
