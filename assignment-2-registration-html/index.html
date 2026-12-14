@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main class="container">
+    <h1>Student Registration Form</h1>
+
+    <section class="panel" id="form-panel">
+        <p class="intro">Fill in the details below to complete your student registration.</p>
+
+        <form id="registration-form">
+            <div class="grid">
+                <label for="full_name">Full Name
+                    <input type="text" id="full_name" name="full_name" maxlength="100"
+                           autocomplete="name" placeholder="Enter your full name" required>
+                </label>
+
+                <label for="usn">USN
+                    <input type="text" id="usn" name="usn" maxlength="30"
+                           placeholder="Enter your USN" required>
+                </label>
+
+                <label for="email">Email
+                    <input type="email" id="email" name="email" autocomplete="email"
+                           placeholder="Enter your email address" required>
+                </label>
+
+                <label for="phone">Phone
+                    <input type="tel" id="phone" name="phone" maxlength="10"
+                           inputmode="numeric" autocomplete="tel"
+                           pattern="[0-9]{10}" placeholder="10-digit phone number"
+                           title="Enter exactly 10 digits" required>
+                </label>
+
+                <label for="dob">Date of Birth
+                    <input type="date" id="dob" name="dob" required>
+                </label>
+
+                <label for="course">Course
+                    <select id="course" name="course" required>
+                        <option value="">Select course</option>
+                        <option value="Computer Science">Computer Science</option>
+                        <option value="Information Science">Information Science</option>
+                        <option value="Electronics">Electronics</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </label>
+
+                <fieldset>
+                    <legend>Gender</legend>
+                    <label class="choice">
+                        <input type="radio" name="gender" value="Male" required> Male
+                    </label>
+                    <label class="choice">
+                        <input type="radio" name="gender" value="Female"> Female
+                    </label>
+                    <label class="choice">
+                        <input type="radio" name="gender" value="Other"> Other
+                    </label>
+                </fieldset>
+
+                <label class="wide" for="address">Address
+                    <textarea id="address" name="address" rows="3" maxlength="1000"
+                              placeholder="Enter your address" required></textarea>
+                    <small class="counter"><span id="address-count">0</span>/1000 characters</small>
+                </label>
+            </div>
+
+            <div class="actions">
+                <button type="submit">Submit Registration</button>
+                <button type="reset" class="secondary">Clear Form</button>
+            </div>
+        </form>
+    </section>
+
+    <section class="panel" id="confirmation-panel" hidden aria-live="polite">
+        <h2>Registration Successful</h2>
+        <p>Thank you for submitting the form. Your entered details are shown below.</p>
+
+        <table>
+            <tbody>
+                <tr><th>Full Name</th><td id="result-full-name"></td></tr>
+                <tr><th>USN</th><td id="result-usn"></td></tr>
+                <tr><th>Email</th><td id="result-email"></td></tr>
+                <tr><th>Phone</th><td id="result-phone"></td></tr>
+                <tr><th>Date of Birth</th><td id="result-dob"></td></tr>
+                <tr><th>Course</th><td id="result-course"></td></tr>
+                <tr><th>Gender</th><td id="result-gender"></td></tr>
+                <tr><th>Address</th><td id="result-address" class="address-cell"></td></tr>
+            </tbody>
+        </table>
+
+        <button type="button" id="edit-button">Back to Registration Form</button>
+    </section>
+</main>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/registration.js"></script>
+</body>
+</html>
