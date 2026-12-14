@@ -44,7 +44,8 @@ function renderPage({ title, message, content, cssPath, homePath }) {
 module.exports = async function handler(req, res) {
   if (req.method !== "POST") {
     res.setHeader("Allow", "POST");
-    return res.status(405).send("Method Not Allowed");
+    res.statusCode = 405;
+    return res.end("Method Not Allowed");
   }
 
   const requestUrl = new URL(req.url, `https://${req.headers.host || "localhost"}`);
