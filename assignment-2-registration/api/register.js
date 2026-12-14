@@ -78,7 +78,9 @@ module.exports = async function handler(req, res) {
       cssPath,
       homePath
     });
-    return res.status(400).setHeader("Content-Type", "text/html; charset=utf-8").send(page);
+    res.statusCode = 400;
+    res.setHeader("Content-Type", "text/html; charset=utf-8");
+    return res.end(page);
   }
 
   const labels = {
@@ -104,5 +106,7 @@ module.exports = async function handler(req, res) {
   });
 
   res.setHeader("Cache-Control", "no-store");
-  return res.status(200).setHeader("Content-Type", "text/html; charset=utf-8").send(page);
+  res.statusCode = 200;
+  res.setHeader("Content-Type", "text/html; charset=utf-8");
+  return res.end(page);
 };
