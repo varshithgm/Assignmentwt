@@ -3,7 +3,7 @@
 **Student:** Varshith GM  
 **USN:** 1BI24CS234
 
-This repository contains two Web Technology programming assignments.
+This repository contains two Web Technology assignments. Assignment 2 has separate PHP and static HTML versions for different hosting platforms.
 
 ## Assignment 1 — Resume and Bio-data Website
 
@@ -18,14 +18,28 @@ A three-page website with:
 
 **Technologies:** HTML, CSS, JavaScript and jQuery.
 
-## Assignment 2 — Online Application / Registration Form
+## Assignment 2 — Online Application / Registration Form (PHP)
 
 **Folder:** `assignment-2-registration/`
 
-A classroom web application using HTML, CSS, JavaScript, jQuery and PHP. The applicant fills in the registration form; PHP validates the submitted values and displays a formatted confirmation page.
+A classroom web application using HTML, CSS, JavaScript, jQuery and PHP. PHP validates the submitted values and displays a formatted confirmation page.
 
-See the [Assignment 2 README](assignment-2-registration/README.md) for local PHP setup, InfinityFree hosting instructions and project file details.
+**Host:** InfinityFree or another PHP-capable hosting provider.
+
+See the [PHP Assignment 2 README](assignment-2-registration/README.md) for local PHP setup and hosting instructions.
+
+## Assignment 2 — Online Application / Registration Form (HTML)
+
+**Folder:** `assignment-2-registration-html/`
+
+A static version of the same registration form using HTML, CSS, JavaScript and jQuery. Browser validation is used, and JavaScript displays a formatted confirmation page after submission.
+
+**Host:** Vercel.
+
+See the [HTML Assignment 2 README](assignment-2-registration-html/README.md) for local testing and Vercel deployment instructions.
+
+**Important difference:** The HTML version does not run PHP or perform server-side validation. It does not save applications, send email or connect to a database. Use the PHP version when the assignment is assessed on PHP server-side processing.
 
 ## Before submission
 
-Review the educational details and project descriptions in Assignment 1 to make sure they are accurate. The SSLC school and passing-year rows are intentionally omitted as requested. Assignment 2 displays the submitted details but does not save applications to a database.
+Review the educational details and project descriptions in Assignment 1 to make sure they are accurate. The SSLC school and passing-year rows are intentionally omitted as requested. Both registration versions display the submitted details but do not save applications to a database.
