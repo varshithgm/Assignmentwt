@@ -3,7 +3,7 @@ $(document).ready(function () {
 
     // Allow digits only in the phone-number field.
     $('#phone').on('input', function () {
-        this.value = this.value.replace(/\\D/g, '').slice(0, 10);
+        this.value = this.value.replace(/\D/g, '').slice(0, 10);
     });
 
     // Show the current address character count.
