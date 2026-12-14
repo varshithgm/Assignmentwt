@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student Registration</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main class="container">
+  <h1>Student Registration Form</h1>
+  <form class="panel" id="registration-form" method="post" action="api/register">
+    <div class="grid">
+      <label>Full Name
+        <input name="full_name" autocomplete="name" required>
+      </label>
+      <label>USN
+        <input name="usn" required>
+      </label>
+      <label>Email
+        <input type="email" name="email" autocomplete="email" required>
+      </label>
+      <label>Phone
+        <input type="tel" id="phone" name="phone" maxlength="10" inputmode="numeric" autocomplete="tel" required>
+      </label>
+      <label>Date of Birth
+        <input type="date" name="dob" required>
+      </label>
+      <label>Course
+        <select name="course" required>
+          <option value="">Select course</option>
+          <option value="Computer Science">Computer Science</option>
+          <option value="Information Science">Information Science</option>
+          <option value="Electronics">Electronics</option>
+          <option value="Other">Other</option>
+        </select>
+      </label>
+      <fieldset>
+        <legend>Gender</legend>
+        <label class="choice"><input type="radio" name="gender" value="Male" required> Male</label>
+        <label class="choice"><input type="radio" name="gender" value="Female" required> Female</label>
+        <label class="choice"><input type="radio" name="gender" value="Other" required> Other</label>
+      </fieldset>
+      <label class="wide">Address
+        <textarea name="address" rows="3" required></textarea>
+      </label>
+    </div>
+    <button type="submit">Submit Registration</button>
+    <button type="reset" class="secondary">Clear Form</button>
+  </form>
+</main>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/registration.js"></script>
+</body>
+</html>
