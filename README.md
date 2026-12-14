@@ -18,39 +18,41 @@ A three-page website with:
 
 **Technologies:** HTML, CSS, JavaScript and jQuery.
 
-Run locally by opening `assignment-1-resume-biodata/index.html` in a browser. For GitHub Pages, enable Pages in the repository settings; the Assignment 1 page will be at `/assignment-1-resume-biodata/`.
-
 ## Assignment 2 — Online Student Registration Form
 
 **Folder:** `assignment-2-registration/`
 
-- `index.php` — registration form, server-side validation and formatted confirmation display
+- `index.html` — student registration form
+- `api/register.js` — server-side validation and formatted confirmation response using a Vercel Node.js Function
 - `css/style.css` — form and result styling
 - `js/registration.js` — jQuery interactions and client-side behaviour
 
-**Technologies:** HTML, CSS, JavaScript, jQuery and PHP.
+**Technologies:** HTML, CSS, JavaScript, jQuery and Node.js (Vercel Function).
 
-### Run locally using XAMPP
+The form checks the submitted details and displays a formatted confirmation page. Like the original PHP version, it does not save registrations to a database.
 
-1. Copy the complete repository folder into the XAMPP `htdocs` directory.
-2. Start Apache in the XAMPP Control Panel. MySQL is not required.
-3. Open `http://localhost/web-technology-assignments/` in a browser.
-4. Open Assignment 2 from the home page or visit `http://localhost/web-technology-assignments/assignment-2-registration/`.
+### Deploy Assignment 2 on Vercel
 
-The PHP form displays the submitted information after validation. It does not store registrations in a database because database storage is not part of the assignment requirement.
+1. Import this GitHub repository into Vercel.
+2. In the Vercel project settings, set **Root Directory** to `assignment-2-registration`.
+3. Keep the framework preset as **Other** and leave the build command and output directory empty.
+4. Deploy. Vercel serves `index.html` as the page and `api/register.js` as the `/api/register` serverless endpoint.
 
-## Hosting
+If the Vercel project already exists, update its Root Directory to `assignment-2-registration` before redeploying.
 
-- Assignment 1 is static HTML/CSS/JavaScript and can be hosted using GitHub Pages.
-- Assignment 2 requires a PHP-enabled hosting provider. GitHub Pages does not execute PHP. Upload the `assignment-2-registration` folder to the public web directory of a PHP host, or deploy the repository to a PHP-capable service.
+## Run locally
+
+Assignment 1 can be opened directly from `assignment-1-resume-biodata/index.html`.
+
+Assignment 2 needs a Node.js serverless-function environment to process submissions. The static HTML file can be previewed locally, but its submission endpoint will only work after deploying to Vercel or running it with the Vercel CLI.
 
 ## Viva points
 
 - **HTML:** structures pages, navigation, tables and form controls.
 - **CSS:** styles the layout, typography, forms and tables.
-- **JavaScript:** adds browser-side interactions.
-- **jQuery:** simplifies event handling and DOM updates.
-- **PHP:** receives form data with `POST`, validates the values and displays a formatted response.
+- **JavaScript:** adds browser-side interactions and phone-number input filtering.
+- **jQuery:** simplifies event handling and DOM interaction.
+- **Node.js Function:** receives form data, validates it on the server, and returns the formatted result page.
 
 ## Before submission
 
