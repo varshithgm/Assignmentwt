@@ -39,6 +39,15 @@ $errors = array();
 $is_submitted = ($_SERVER['REQUEST_METHOD'] === 'POST');
 $is_success = false;
 
+$allowed_courses = array(
+    'Computer Science',
+    'Information Science',
+    'Electronics',
+    'Other'
+);
+
+$allowed_genders = array('Male', 'Female', 'Other');
+
 if ($is_submitted) {
     foreach ($fields as $key => $value) {
         $fields[$key] = get_post_value($key);
@@ -68,18 +77,9 @@ if ($is_submitted) {
         $errors[] = 'Select a valid date of birth.';
     }
 
-    $allowed_courses = array(
-        'Computer Science',
-        'Information Science',
-        'Electronics',
-        'Other'
-    );
-
     if (!in_array($fields['course'], $allowed_courses, true)) {
         $errors[] = 'Select a course.';
     }
-
-    $allowed_genders = array('Male', 'Female', 'Other');
 
     if (!in_array($fields['gender'], $allowed_genders, true)) {
         $errors[] = 'Select a gender.';
